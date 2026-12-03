@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2027 年 1 月 31 日至 2 月 9 日的東京、仙台、松島和豬苗代冬季親子行程。">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f4f4ed">
+  <title>東京・東北冬日親子行</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./photos.js"></script>
+  <script defer src="./itinerary.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#days">跳到每日行程</a>
+  <header class="bar">
+    <div class="frame top">
+      <a class="brand" href="#top"><span aria-hidden="true">❄</span> 東京・東北冬日親子行</a>
+      <nav aria-label="網站導覽"><a href="#days">每日行程</a><a href="#stays">住宿</a><a href="#bookings">交通與票券</a></nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="frame hero" aria-labelledby="main-title">
+      <div class="intro">
+        <p class="kicker"><time datetime="2027-01-31">2027.01.31</time><span aria-hidden="true"> — </span><time datetime="2027-02-09">02.09</time></p>
+        <h1 id="main-title">一起去日本<br>過寒假！</h1>
+        <p class="lede">我們會搭飛機去東京，再坐快快的新幹線到仙台。一起去松島坐船，也到豬苗代的雪地滑雪！</p>
+        <a class="primary" href="#days">看看每天去哪裡</a>
+      </div>
+      <figure class="cover">
+        <img src="./photos/ski.webp" width="667" height="333" alt="豬苗代 Listel Ski Fantasia 的雪道、滑雪者與吊椅，左側是飯店翼塔樓">
+        <figcaption>豬苗代 Listel Ski Fantasia 滑雪場。看看雪道上方的吊椅，左邊就是我們住的翼塔樓。<a href="https://www.listel-inawashiro.jp/english2/">照片來源</a></figcaption>
+      </figure>
+    </section>
+    <section class="route" aria-label="10 天 9 夜住宿路線">
+      <div class="frame route-content">
+        <p>10 天 9 夜<span>一起搭飛機、火車和巴士</span></p>
+        <ol id="route-list"></ol>
+      </div>
+    </section>
+    <section class="frame section" id="days">
+      <div class="section-head">
+        <div><h2>每日行程</h2><p>看看照片，找找你最想去的地方！</p></div>
+        <div class="filters" role="group" aria-label="依地區篩選">
+          <button type="button" data-area="all" aria-pressed="true">全部</button>
+          <button type="button" data-area="tokyo" aria-pressed="false">東京・成田</button>
+          <button type="button" data-area="tohoku" aria-pressed="false">東北</button>
+        </div>
+      </div>
+      <p id="filter-status" class="sr-only" role="status"></p>
+      <noscript><p>請啟用 JavaScript 以看看每天去哪裡和交通資料。</p></noscript>
+      <div id="day-list" class="day-list"></div>
+    </section>
+    <section class="stay-band" id="stays">
+      <div class="frame section">
+        <h2>住宿</h2>
+        <p class="section-note">看看這幾天我們睡在哪裡。</p>
+        <div id="stay-list" class="stay-list"></div>
+      </div>
+    </section>
+    <section class="frame section" id="bookings">
+      <h2>交通與票券</h2>
+      <p class="section-note">查火車、巴士、船和門票。</p>
+      <div class="book-list" id="book-list"></div>
+    </section>
+  </main>
+  <footer class="bar foot">
+    <div class="frame">
+      <p>本頁更新於 <time id="updated"></time>。班次與活動請以各營運單位公告為準。</p>
+      <details class="photo-credits"><summary>照片來源與授權</summary><p>照片附有 Wikimedia Commons、Flickr、景點或飯店的來源連結。照片依版面縮小或裁切。</p><ul id="photo-credits"></ul></details>
+    </div>
+  </footer>
+</body>
+</html>
